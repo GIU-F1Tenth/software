@@ -30,6 +30,8 @@ setup(
     entry_points={
         'console_scripts': [
             'lidar_filter=lidar_filter.lidar_filter_node:main',
+            'virtual_wall_filter=lidar_filter.virtual_wall_node:main',
+            'virtual_wall_editor=lidar_filter.virtual_wall_editor:main',
         ],
     },
 )
